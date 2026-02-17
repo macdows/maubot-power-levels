@@ -1,0 +1,10 @@
+maubot: 0.1.0
+id: app.cliquers.powerlevels
+version: 1.0.0
+license: MIT
+modules:
+- power_levels
+main_class: PowerLevels
+config: true
+extra_files:
+- base-config.yaml
